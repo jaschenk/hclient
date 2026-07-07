@@ -11,6 +11,8 @@
 .mtj.tmp/
 
 # Package Files #
+target/
+tmp/
 *.jar
 *.war
 *.nar
